@@ -1,0 +1,6 @@
+env/
+sample_output/
+__pycache__/
+train_processor.log
+train_wagon_analyzer.log
+output/
